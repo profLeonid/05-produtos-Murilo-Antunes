@@ -10,20 +10,20 @@
 <body class="bg-red-400 h-screen flex flex-col items-center justify-center gap-5">
     <section class="bg-red-500 h-[50vh] w-[500px] flex flex-col items-center p-10 border-[2px] gap-5">
         <h1 class="text-[38px] text-center text-white ">Lista de Produtos</h1>
-        <input type="text" class="border rounded px-3 border-[2px] bg-white"  id="codigo" placeholder="codigo" >
-        <input type="text" class="border rounded px-3 border-[2px] bg-white"  id="produto" placeholder="produto" >
-        <input type="text" class="border rounded px-3 border-[2px] bg-white"  id="quantidade" placeholder="quantidade" >
+        <input type="text" class="border rounded px-3 border-[2px] bg-white"  id="codigo" placeholder="Código" >
+        <input type="text" class="border rounded px-3 border-[2px] bg-white"  id="produto" placeholder="Produto" >
+        <input type="text" class="border rounded px-3 border-[2px] bg-white"  id="quantidade" placeholder="Quantidade" >
         <button class="text-white bg-blue-500 px-4 py-2 rounded border-[2px] border-black" onclick="adicionarProduto()">Adicionar</button>
-        <table>
-            <thead>
-                <tr>
-                    <th scope="col">Código</th>
-                    <th scope="col">Produto</th>
-                    <th scope="col">Quantidade</th>
+        <table >
+            <thead  >
+                <tr class="flex w-[400px] bg-white gap">
+                    <th scope="col" class="w-[34%] border-2 border-solid">Código</th>
+                    <th scope="col" class="w-[34%] border-2 border-l-[0px] border-solid">Produto</th>
+                    <th scope="col" class="w-[33%] border-2 border-l-[0px] border-solid">Quantidade</th>
                 </tr>
             </thead>
 
-            <tbody id="tabelas">
+            <tbody id="tabelas" class="">
 
             </tbody>
         </table>
